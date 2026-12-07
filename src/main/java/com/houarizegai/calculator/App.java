@@ -1,5 +1,5 @@
 #### This is java projrct for calculator########
-package com.houarizegai.calcu;
+package com.houarizegai.calculator;
 
 import com.houarizegai.calculator.ui.CalculatorUI;
 
